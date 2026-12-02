@@ -4,4 +4,4 @@
 ## Guy Ring 31cm
 A ring for mast(rod) guying
 
-<img src="/img.png" alt="ring31cm" width="600"/></img>
+<img src="/ring_31cm/img.png" alt="ring31cm" width="600"/></img>
