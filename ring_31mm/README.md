@@ -1,4 +1,4 @@
-# Guy Ring 31mm
-A ring for mast(rod) guying with diameter of 31mm and 3mm holes.
+# Guy Ring 30.6mm
+A ring for mast(rod) guying with diameter of 30.6mm and 5mm holes.
 
 <img src="/ring_31mm/img.png" alt="ring31mm" width="600"/></img>
